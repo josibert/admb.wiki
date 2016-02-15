@@ -1,3 +1,11 @@
+### Neural Networks Model Implementation
+Deep neural networks are powerful supervised learners for large labeled data sets. One implementation of these models is provided by the Caffe open-source C++ library.
+
+Skills : C++
+
+Mentors : Jimmy
+
+
 ### Create start for new option for mcmc
 
 Mentor : Jim
@@ -16,3 +24,6 @@ Skills : C++
 Skills: C++
 
 Mentor : Helena
+
+
+
