@@ -1,1 +1,5 @@
-Welcome to the admb wiki!
+### Create start for new option for mcmc
+
+Mentor : Jim
+
+Skills: C++
